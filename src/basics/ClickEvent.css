@@ -1,0 +1,26 @@
+.click-event-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.click-button {
+  background-color: #4caf50;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.click-button:hover {
+  background-color: #45a049;
+}
+
+.message {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #333;
+  font-weight: bold;
+}
